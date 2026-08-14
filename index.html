@@ -10,11 +10,26 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
+  <canvas id="bg-canvas"></canvas>
+
   <main class="todo-card">
     <header class="card-header">
-      <h2>Task Manager</h2>
-      <p class="sub-text">Keep track of your daily tasks</p>
+      <div class="greeting-row">
+        <h2 id="greeting-text">Good Evening</h2>
+        <span class="badge">Task Tracker</span>
+      </div>
+      <p class="sub-text">Keep track of your daily tasks & productivity</p>
     </header>
+
+    <section class="progress-section">
+      <div class="progress-info">
+        <span class="progress-label">Task Progress</span>
+        <span id="progress-percent">0%</span>
+      </div>
+      <div class="progress-track">
+        <div id="progress-bar" class="progress-fill"></div>
+      </div>
+    </section>
 
     <form id="todo-form" class="todo-input-group">
       <input type="text" id="task-input" placeholder="What needs to be done?..." autocomplete="off" required />
@@ -28,6 +43,7 @@
       <button id="clear-completed" class="clear-btn">Clear Completed</button>
     </footer>
   </main>
+
   <script src="script.js"></script>
 </body>
 </html>
