@@ -71,5 +71,5 @@ synent-task5-todoapp-vishvjit/
 
 ## 👨‍💻 Author
 
-**Vishvjit Rajput**  
+**Rajput VishvjitSingh**  
 GitHub: [@Sabii01](https://github.com/Sabii01)
