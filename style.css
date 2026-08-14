@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #030102;
+  padding: 1rem;
+  color: #f8fafc;
+}
+
+.todo-card {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(15, 5, 8, 0.85);
+  border-radius: 18px;
+  padding: 1.75rem 1.5rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.9);
+  border: 1px solid rgba(225, 29, 72, 0.22);
+}
+
+.card-header h2 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.sub-text {
+  color: #a1a1aa;
+  font-size: 0.85rem;
+  margin-top: 0.2rem;
+  margin-bottom: 1rem;
+}
+
+.todo-input-group {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.todo-input-group input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.75rem 0.9rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(225, 29, 72, 0.22);
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+#add-btn {
+  padding: 0.75rem 1.15rem;
+  background: #e11d48;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.task-list {
+  list-style: none;
+  max-height: 230px;
+  overflow-y: auto;
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 0.7rem 0.85rem;
+  border-radius: 10px;
+}
+
+.task-item.completed .task-text {
+  text-decoration: line-through;
+  color: #71717a;
+}
+
+.task-content {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.task-checkbox {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #71717a;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.task-checkbox:checked {
+  background-color: #ef4444;
+  border-color: #ef4444;
+}
+
+.task-text {
+  font-size: 0.88rem;
+  color: #f4f4f5;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: #71717a;
+  cursor: pointer;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+  color: #a1a1aa;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 0.85rem;
+}
+
+.clear-btn {
+  background: transparent;
+  border: none;
+  color: #a1a1aa;
+  cursor: pointer;
+}
