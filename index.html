@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Tracker - Synent</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="todo-card">
+    <header class="card-header">
+      <h2>Task Manager</h2>
+      <p class="sub-text">Keep track of your daily tasks</p>
+    </header>
+
+    <form id="todo-form" class="todo-input-group">
+      <input type="text" id="task-input" placeholder="What needs to be done?..." autocomplete="off" required />
+      <button type="submit" id="add-btn">+ Add</button>
+    </form>
+
+    <ul id="task-list" class="task-list"></ul>
+
+    <footer class="card-footer">
+      <span id="task-count">0 tasks left</span>
+      <button id="clear-completed" class="clear-btn">Clear Completed</button>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
